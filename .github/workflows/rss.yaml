@@ -1,8 +1,9 @@
 name: rss
 on:
-  schedule:
-    # 17:00 Asia/Tokyo
-    - cron: "0 8 * * *"
+  workflow_dispatch:
+  # 17:00 Asia/Tokyo
+  # schedule:
+  #   - cron: "0 8 * * *"
 jobs:
   main:
     name: bq-release-notes
