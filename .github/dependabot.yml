@@ -6,7 +6,7 @@ updates:
       interval: "monthly"
     cooldown:
       default-days: 30
-    open-pull-requests-limit: 50
+    open-pull-requests-limit: 0
     ignore:
       - dependency-name: "@types/vscode"
     groups:
@@ -24,7 +24,7 @@ updates:
       interval: "monthly"
     cooldown:
       default-days: 30
-    open-pull-requests-limit: 50
+    open-pull-requests-limit: 0
     groups:
       minor-and-patch:
         applies-to: version-updates
